@@ -20,6 +20,7 @@
     "index.d.ts"
   ],
   "scripts": {
+    "test": "node --test test/*.test.js",
     "release": "release-it",
     "changelog:last": "conventional-changelog -p angular -r 2",
     "changelog:preview": "conventional-changelog -p angular -u",
